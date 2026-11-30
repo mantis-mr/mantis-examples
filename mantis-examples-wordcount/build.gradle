@@ -14,8 +14,8 @@ task execute(type: JavaExec) {
 }
 
 dependencies {
-    implementation project(':mantis-runtime')
-    implementation project(':mantis-examples:mantis-examples-core')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
+    implementation project(':mantis-examples-core')
     implementation libraries.spectatorApi
     implementation 'com.twitter:hbc-core:2.2.0'
 

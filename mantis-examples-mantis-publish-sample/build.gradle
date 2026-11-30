@@ -31,7 +31,7 @@ ext {
 
 
 dependencies {
-    implementation project(":mantis-publish:mantis-publish-netty-guice")
+    implementation "io.mantisrx:mantis-publish-netty-guice:${mantisVersion}"
 
     implementation libraries.rxJava
 

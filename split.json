@@ -1,0 +1,48 @@
+{
+  "upstream": "https://github.com/Netflix/mantis",
+  "upstream_branch": "master",
+  "upstream_commit": "a62cebaf833a65463b3e0222640701525950e2b7",
+  "upstream_release": "v5.0.3 (latest tag; HEAD is ahead of it)",
+  "repository": "mantis-examples",
+  "kind": "applications",
+  "modules": [
+    "mantis-examples-core",
+    "mantis-examples-groupby-sample",
+    "mantis-examples-jobconnector-sample",
+    "mantis-examples-mantis-publish-sample",
+    "mantis-examples-sine-function",
+    "mantis-examples-synthetic-sourcejob",
+    "mantis-examples-twitter-sample",
+    "mantis-examples-wordcount"
+  ],
+  "unbuilt_modules": [
+    "mantis-examples-mantis-publish-web-sample"
+  ],
+  "path_renames": {
+    "mantis-examples/mantis-examples-core/": "mantis-examples-core/",
+    "mantis-examples/mantis-examples-groupby-sample/": "mantis-examples-groupby-sample/",
+    "mantis-examples/mantis-examples-jobconnector-sample/": "mantis-examples-jobconnector-sample/",
+    "mantis-examples/mantis-examples-mantis-publish-sample/": "mantis-examples-mantis-publish-sample/",
+    "mantis-examples/mantis-examples-sine-function/": "mantis-examples-sine-function/",
+    "mantis-examples/mantis-examples-synthetic-sourcejob/": "mantis-examples-synthetic-sourcejob/",
+    "mantis-examples/mantis-examples-twitter-sample/": "mantis-examples-twitter-sample/",
+    "mantis-examples/mantis-examples-wordcount/": "mantis-examples-wordcount/",
+    "mantis-examples/mantis-examples-mantis-publish-web-sample/": "mantis-examples-mantis-publish-web-sample/",
+    "mantis-examples/README.md": "OVERVIEW.md",
+    "README.md": "UPSTREAM-README.md"
+  },
+  "historical_paths": 81,
+  "requires": [
+    "mantis-common",
+    "mantis-runtime",
+    "mantis-publish",
+    "mantis-control-plane-api",
+    "mantis-executor",
+    "mantis-connectors"
+  ],
+  "used_by": [
+    "mantis-server-agent",
+    "mantis-testcontainers"
+  ],
+  "workspace_version": "5.0.3"
+}

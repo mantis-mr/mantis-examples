@@ -40,7 +40,7 @@ ext {
 
 
 dependencies {
-    compile project(":mantis-publish:mantis-publish-netty-guice")
+    compile "io.mantisrx:mantis-publish-netty-guice:${mantisVersion}"
 
     providedCompile 'javax.servlet:javax.servlet-api:3.1.0'
     implementation "com.netflix.spectator:spectator-ext-ipc:$spectatorVersion"

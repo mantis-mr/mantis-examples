@@ -16,8 +16,8 @@ task execute(type: JavaExec) {
 dependencies {
     api libraries.mantisShaded
 
-    implementation project(':mantis-runtime')
-    implementation project(':mantis-connectors:mantis-connector-job-source')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
+    implementation "io.mantisrx:mantis-connector-job-source:${mantisVersion}"
 
     implementation libraries.slf4jApi
     implementation libraries.slf4jLog4j12

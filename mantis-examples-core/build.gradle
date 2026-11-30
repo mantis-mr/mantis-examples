@@ -1,7 +1,7 @@
 apply plugin: 'java-library'
 
 dependencies {
-    implementation project(':mantis-runtime')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
 
     implementation libraries.slf4jApi
     implementation libraries.slf4jLog4j12

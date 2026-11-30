@@ -14,7 +14,7 @@ task execute(type: JavaExec) {
 }
 
 dependencies {
-    implementation project(':mantis-runtime')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
     implementation libraries.spectatorApi
 
     implementation libraries.mockneat

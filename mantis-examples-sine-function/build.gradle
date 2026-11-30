@@ -27,11 +27,11 @@ task execute(type:JavaExec) {
     classpath = sourceSets.main.runtimeClasspath
 }
 dependencies {
-    implementation project(':mantis-runtime-executor')
+    implementation "io.mantisrx:mantis-runtime-executor:${mantisVersion}"
     implementation libraries.spectatorApi
 }
 
 // Add explicit dependency on copyLibs task from mantis-runtime-executor
 // This fixes the build error where compileJava uses output from copyLibs without declaring a dependency
-compileJava.dependsOn(":mantis-runtime-executor:copyLibs")
-delombok.dependsOn(":mantis-runtime-executor:copyLibs")
+compileJava.dependsOn(siblingTask('mantis-executor', ':mantis-runtime-executor:copyLibs'))
+delombok.dependsOn(siblingTask('mantis-executor', ':mantis-runtime-executor:copyLibs'))
